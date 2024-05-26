@@ -3,6 +3,11 @@ import streamlit as st
 import os
 from dotenv import load_dotenv
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Load environment variables from .env file
 load_dotenv()
 # REPLICATE_API_URL = "https://replicate.com/account/api-tokens"
@@ -69,6 +74,8 @@ if prompt := st.chat_input(placeholder="how may I help you?"):
 with st.sidebar:
     st.write()
     # Add a button to navigate to the Blogging social app
-    if st.button("Go to Blog App"):
-       st.markdown(f"[Go to Blog App]({https://politegreencow.github.io/group11/})")
+if st.button("Go to Blog App"):
+    st.markdown("[Go to Blog App](https://group-blog-app2.netlify.app)")
+
+
        
